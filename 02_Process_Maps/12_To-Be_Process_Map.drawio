@@ -1,0 +1,230 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="KQcjUa5xIKsBx4DqjzFw">
+    <mxGraphModel dx="3962" dy="2027" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-3" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Start" vertex="1">
+          <mxGeometry height="80" width="120" x="480" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-5" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Enter personal and financial details" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-7" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Display mandatory document checklist" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-9" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Upload Required Supporting Documents" vertex="1">
+          <mxGeometry height="70" width="120" x="480" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-11" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Validate mandatory documents and application information" vertex="1">
+          <mxGeometry height="70" width="120" x="480" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-13" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-19" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font size=&quot;1&quot;&gt;Are all mandatory documents valid?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="110" x="485" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-16" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notify Applicant" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="390" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-17" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Upload corrected documents" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-23" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Record application submission and validation status" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="610" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Revalidate Documents" vertex="1">
+          <mxGeometry height="30" width="130" x="360" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-25" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Loan Operations reviews application" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-27" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Verify submitted information and supporting documents" vertex="1">
+          <mxGeometry height="70" width="120" x="720" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-29" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Record verification results in shared application records" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-31" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Transfer application to Credit assessment and assign responsibility" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-33" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Review application and previously recorded verification results" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-35" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Record credit assessment findings and recommendation" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-37" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Transfer assessment outcome to Compliance / Risk" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-39" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Review application against compliance and risk requirements" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1810" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-41" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Record compliance assessment findings and outstanding requirements" vertex="1">
+          <mxGeometry height="70" width="120" x="720" y="1940" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-43" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-50" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000.0000000000002" y="2130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-40" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Are all compliance requirements satisfied?" vertex="1">
+          <mxGeometry height="120" width="120" x="720" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-45" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Notify applicant of outstanding requirements&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="2100" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-47" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Submit additional information or clarification" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="2220" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="600" y="2100" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Return to Compliance/Risk Review" vertex="1">
+          <mxGeometry height="40" width="200" x="560" y="2210" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-53" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Proceed to authorised lending decision&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1000" y="2100" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="890" y="2095" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-55" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Review Credit Assessment and Compliance Findings" vertex="1">
+          <mxGeometry height="60" width="120" x="1000" y="2220" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-57" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-60" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-67" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-54" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is the loan application approved?" vertex="1">
+          <mxGeometry height="110" width="110" x="1005" y="2340" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-63" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Record loan rejection decision" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="2365" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="918" y="2365" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-65" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JZaKPiJtBItLHMjKaEO6-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Record loan approval decision" vertex="1">
+          <mxGeometry height="60" width="120" x="1250" y="2365" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="1140" y="2365" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-69" edge="1" parent="1" source="JZaKPiJtBItLHMjKaEO6-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.637;entryDx=0;entryDy=0;entryPerimeter=0;" target="JZaKPiJtBItLHMjKaEO6-66">
+          <mxGeometry relative="1" x="-0.0667" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="2670" />
+            </Array>
+            <mxPoint x="1000" y="2810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notify applicant of loan rejection" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="2480" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-70" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" x="-0.2903" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="2670" />
+            </Array>
+            <mxPoint x="1310" y="2550" as="sourcePoint" />
+            <mxPoint x="1120" y="2670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notify applicant of loan approval" vertex="1">
+          <mxGeometry height="60" width="120" x="1250" y="2480" as="geometry" />
+        </mxCell>
+        <mxCell id="JZaKPiJtBItLHMjKaEO6-66" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="END&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="1000" y="2620" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
