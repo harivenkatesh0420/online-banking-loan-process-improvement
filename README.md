@@ -40,11 +40,9 @@ A hypothetical retail bank is concerned about incomplete loan applications and a
 
 **As-Is process**
 
-![As-Is process map](02_Process_Maps/06_As-Is_Process_Map.png)
 
 **To-Be process**
 
-![To-Be process map](02_Process_Maps/12_To-Be_Process_Map.png)
 
 ## Key findings (hypothetical)
 
